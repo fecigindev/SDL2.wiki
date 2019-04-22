@@ -1,0 +1,1 @@
+folder ini menyediakan code untuk membuat program dengan SDL2
